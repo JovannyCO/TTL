@@ -124,7 +124,7 @@ sudo /usr/lib/systemd/systemd-sysctl /etc/sysctl.d/99-ttl.conf
   systemd=true
   ```
 
-- El valor depende del modo de red: `wslinfo --networking-mode` responde `nat` o `mirrored`. El modo `mirrored` se activa con `networkingMode=mirrored` en la sección `[wsl2]` de `%UserProfile%\.wslconfig`, en Windows 11 22H2 o superior ([documentación de Microsoft](https://learn.microsoft.com/es-es/windows/wsl/networking)).
+- El valor depende del modo de red: `wslinfo --networking-mode` responde `nat` o `mirrored`. Con `nat`, cambia los cuatro 65 del archivo por 66, porque Windows resta 1; con `mirrored`, déjalos en 65. El modo `mirrored` se activa con `networkingMode=mirrored` en la sección `[wsl2]` de `%UserProfile%\.wslconfig`, en Windows 11 22H2 o superior ([documentación de Microsoft](https://learn.microsoft.com/es-es/windows/wsl/networking)).
 - Windows y WSL2 fijan su TTL por separado: cambiar uno no cambia el otro, porque cada sistema arma sus propios paquetes.
 
 ## ¿Cómo comprobar que quedó bien?
@@ -134,8 +134,10 @@ Con tres pruebas: el valor configurado, que el sistema lo use y que el celular s
 | Qué | Windows | Linux y WSL2 |
 |---|---|---|
 | Valor configurado | `netsh int ipv4 show glob` y `netsh int ipv6 show glob` | `cat /proc/sys/net/ipv4/ip_default_ttl` y `grep . /proc/sys/net/ipv6/conf/*/hop_limit` |
-| El sistema lo usa | `ping -n 1 127.0.0.1` → `TTL=65` | `ping -c1 127.0.0.1` y `ping -c1 ::1` → `ttl=65` |
-| El celular sale con 64 | `ping -n 1 172.20.10.1` → `TTL=64` | `ping -c1 172.20.10.1` → `ttl=64` |
+| El sistema lo usa | `ping -n 1 127.0.0.1` → `TTL=65` | `ping -c1 127.0.0.1` y `ping -c1 ::1` → `ttl=65` (`ttl=66` en WSL2 con NAT) |
+| El celular sale con 64 | `ping -n 1 172.20.10.1` → `TTL=64` | `ping -c1 172.20.10.1` → `ttl=64` (`ttl=63` en WSL2 con NAT) |
+
+En WSL2 en modo NAT, ese 63 es correcto: el celular responde con 64 y Windows, que hace de router, le resta 1 antes de entregarle la respuesta a WSL2.
 
 En IPv6, el router de la red puede anunciar su propio Hop Limit (campo *Cur Hop Limit*, [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)). Por eso conviene verificar con el equipo ya conectado a la zona Wi-Fi.
 
