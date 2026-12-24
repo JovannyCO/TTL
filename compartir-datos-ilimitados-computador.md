@@ -1,165 +1,82 @@
-[![Jovanny.CO: Guía fácil en 4 pasos: ajusta Windows para usar los datos de tu celular](assets/brand/guia-facil-ttl-windows-jovanny-co-header.png)](#paso-a-paso)
-
-# ¿Pagas datos ilimitados, pero solo puedes compartir unos pocos con tu computador?
+# ¿Tienes datos ilimitados, pero pocos para compartir con tu computador? Haz que te rindan
 
 Por [Jovanny Medina Cifuentes](#quién-hizo-esta-guía), Analista de Sistemas y Desarrollador de Software · Cali, Colombia
 
-Ya pagaste por datos ilimitados. En el celular lo son, pero en el computador, donde trabajas o estudias, te toca racionarlos o pagar otro internet.
+Muchos planes tienen dos cuentas: los datos que usas en el celular y los que compartes con otros equipos. Aunque la primera sea ilimitada, la segunda suele tener un tope.
 
-**En corto:** muchos planes ilimitados lo son solo en el celular y traen un cupo aparte para compartir. El operador puede distinguir tu computador por un número que viaja con los datos, llamado **TTL**. En Windows lo cambias en cuatro pasos, sin instalar nada: con 65, al operador le llega 64, igual que desde el celular.
-
-El ajuste quita esa señal, pero no aumenta tu cupo: mira [qué está comprobado y qué no](#qué-está-comprobado-y-qué-no). Esta es la guía fácil para Windows; el detalle técnico está en la [guía completa](README.md).
-
-## ¿Por qué mi plan ilimitado limita los datos para compartir?
-
-Porque son dos cuentas distintas: lo que gasta el celular y lo que gastan los equipos conectados a él. La palabra «ilimitado» suele cubrir solo la primera.
-
-- **Un ejemplo:** una oferta de Claro de febrero de 2026 incluía navegación libre y «hasta 60GB para compartir internet con otros dispositivos» ([condiciones de la oferta](https://www.claro.com.co/portal/co/recursos_contenido/pdf/terminos-y-condiciones-plan-promocional-ilimitado-cliente-todo-claro.pdf)).
-- **Le pasa a mucha gente:** en un estudio de Tigo de 2021, el 92% de los encuestados dijo que los datos que comparte tienen un límite. El 23% sintió frustración al enterarse ([Portafolio](https://www.portafolio.co/negocios/empresas/el-66-de-usuarios-moviles-comparte-datos-al-menos-3-veces-por-semana-555620)).
-
-## ¿Se puede quitar el límite de datos compartidos?
-
-El límite lo pone tu plan, y solo cambia si cambias de plan. Lo que sí puedes cambiar es el número que le muestra al operador que los datos salen del computador, y eso es lo que hace esta guía.
-
-## ¿Qué hago si se me acabaron los datos para compartir?
-
-Mira en la app de tu operador cuánto te queda y cuándo se renueva. Si todavía tienes, el problema puede ser otro, como la señal. Si se acabaron, puedes esperar la renovación, comprar más o pasarte a un plan que deje compartir más.
-
-## ¿Cómo sabe el operador que es el computador?
-
-Por el TTL. Todo lo que envías por internet lleva ese número, y cada equipo que lo reenvía le resta 1.
-
-Lo que sale del celular llega al operador con 64. Lo que sale del computador pasa primero por el celular, que le resta 1, y llega con otro número:
-
-| De dónde sale | Número inicial | Número que ve el operador |
-|---|---|---|
-| Del celular | 64 | 64 |
-| De Windows, sin el ajuste | 128 | 127: se nota |
-| De Windows, con el ajuste | 65 | 64: igual que el celular |
-
-Por eso el ajuste es poner **65** en Windows.
-
-## ¿Esta guía es para ti?
-
-Sí, si cumples las tres condiciones:
-
-- Tu computador tiene Windows 10 o Windows 11.
-- Lo conectas directo al celular, por cable o por zona Wi-Fi. Esa zona también se llama punto de acceso, *hotspot* o, en iPhone, «Compartir Internet».
-- Tienes permiso de administrador, el mismo que se necesita para instalar programas. Si el computador es del trabajo, pregúntale primero a quien lo administra.
-
-Si usas Linux, sigue la [guía completa](README.md#cómo-cambiar-el-ttl-en-linux-y-wsl2). Los Mac, las tabletas, los televisores y las consolas no están cubiertos.
-
-## Antes de empezar
-
-- **No te da más datos.** Lo que gastes se sigue descontando de tu plan.
-- **No es una garantía.** El operador puede notar que compartes datos por [otras señales](README.md#qué-no-hace).
-- **No cambia tu contrato.** Revisa las condiciones de tu plan y [qué dice la ley en Colombia](README.md#qué-dice-la-ley-en-colombia).
+El computador puede gastar esa segunda cuenta muy rápido, porque descarga cosas sin que se lo pidas. Con estos cuatro pasos te rinde más. Sirven en Windows 10 y 11, y no se instala nada.
 
 ## Paso a paso
 
-### 1. Abre la ventana de comandos como administrador
+### 1. Mira cuántos datos para compartir te quedan
 
-1. Haz clic derecho en el botón **Inicio** de Windows.
-2. Elige **Terminal (Administrador)**. En Windows 10 se llama **Windows PowerShell (Administrador)**.
-3. Windows pregunta si permites hacer cambios en el dispositivo. Elige **Sí**.
+Abre la app de tu operador y busca **datos para compartir**. Anota cuántos te quedan y qué día se renuevan.
 
-Se abre una ventana para escribir texto. Es normal que se vea tan sencilla.
+Si no los encuentras, pregúntale a tu operador: «¿Cuántos datos puedo compartir y qué pasa cuando se acaban?».
 
-### 2. Pega el primer comando
+### 2. Dile a Windows que esa conexión es limitada
 
-Copia esta línea, pégala en la ventana con **Ctrl + V** y presiona **Enter**:
+Windows lo llama **conexión de uso medido**. Con esa opción activa, reduce lo que descarga por su cuenta, como algunas actualizaciones y la sincronización de aplicaciones.
 
-```powershell
-netsh int ipv4 set glob defaultcurhoplimit=65
-```
+1. Conecta el computador a los datos del celular, como siempre.
+2. Abre **Configuración** y entra a **Red e Internet**.
+3. Elige **Wi-Fi**. Si conectas el celular por cable, elige **Ethernet**.
+4. Haz clic en la red a la que estás conectado.
+5. Activa **Conexión de uso medido**.
 
-Si salió bien, responde **Aceptar** u **Ok**.
+### 3. Deja lo pesado para otra red
 
-### 3. Pega el segundo comando
+Lo que más gasta suele ser el video. Por ejemplo, Netflix usa [hasta 3 GB por hora](https://help.netflix.com/es/node/87) en alta definición y hasta 0,7 GB en calidad media. Con 60 GB para compartir, eso son unas 20 horas en alta o unas 85 en media.
 
-Haz lo mismo con esta línea. Son dos porque internet usa dos tipos de direcciones, IPv4 e IPv6, y cada uno guarda su propio número:
+- Baja la calidad del video cuando uses los datos del celular.
+- Guarda las descargas grandes, los juegos y las copias de seguridad para el Wi-Fi de la casa o la oficina.
 
-```powershell
-netsh int ipv6 set glob defaultcurhoplimit=65
-```
+### 4. Si no te alcanzan, busca un plan que comparta más
 
-### 4. Comprueba que quedó
+Compara cuántos datos deja **compartir** cada plan, no solo si dice «ilimitado». Si trabajas o estudias todos los días en el computador, ese es el número que te importa.
 
-En la misma ventana, pega esta línea y presiona **Enter**:
+## ¿Cómo sé que funcionó?
 
-```powershell
-ping 127.0.0.1
-```
-
-Salen varias líneas parecidas. Si terminan en **TTL=65**, ya quedó: puedes cerrar la ventana.
-
-## ¿Y si algo no sale bien?
-
-- **Dice que necesitas permisos o ejecutar como administrador:** cierra la ventana y repite desde el paso 1. Fíjate en elegir la opción que dice **(Administrador)**.
-- **Termina en TTL=128:** el cambio no se guardó. Repite los pasos 1 y 2, y revisa que copiaste la línea completa.
-- **No aparece la opción de administrador o Windows pide una contraseña que no tienes:** tu usuario no tiene ese permiso. Pídele ayuda a quien administra el computador.
-
-## ¿Cómo lo deshago?
-
-Abre la ventana como en el paso 1 y pega estas dos líneas, una por una. Dejan Windows con su número original:
-
-```powershell
-netsh int ipv4 set glob defaultcurhoplimit=128
-```
-
-```powershell
-netsh int ipv6 set glob defaultcurhoplimit=128
-```
-
-## ¿Qué está comprobado y qué no?
-
-Se midió el 23 de diciembre de 2026 con Windows 11 y un iPhone, en la red de un operador colombiano. Un servicio de internet mostró el número con el que le llegaban los datos de cada uno:
-
-| Equipo | Número más alto que llegó |
-|---|---|
-| iPhone | 47 |
-| Windows, antes del ajuste | 110 |
-| Windows, después del ajuste | 47: igual que el iPhone |
-
-Son menores que los de la tabla anterior porque, después de tu operador, los datos pasan por más equipos y cada uno resta 1.
-
-- **Comprobado:** con el ajuste, los datos de Windows llegan con el mismo número que los del iPhone.
-- **Sin comprobar:** que el operador deje de descontar de tu cupo para compartir lo que gasta el computador. Depende de cada operador.
-
-Para saberlo en tu caso, mira tu cupo en la app del operador, usa el computador un rato y vuelve a mirarlo.
+La opción **Conexión de uso medido** debe quedar activada. Luego compara tu saldo para compartir después de unos días de uso normal. Cuánto te rinde depende de lo que hagas en el computador.
 
 ## Preguntas frecuentes
 
-### ¿Tengo que repetirlo cada vez que comparto datos?
+### ¿Por qué mi plan ilimitado tiene pocos datos para compartir?
 
-No. Windows lo guarda, también después de reiniciar. Si tienes dudas, repite el paso 4.
+Porque «ilimitado» suele referirse a lo que usas en el propio celular. Por ejemplo, una oferta de Claro de febrero de 2026 incluía navegación libre y «hasta 60GB para compartir internet con otros dispositivos» ([condiciones de la oferta](https://www.claro.com.co/portal/co/recursos_contenido/pdf/terminos-y-condiciones-plan-promocional-ilimitado-cliente-todo-claro.pdf)). Las condiciones de tu plan dicen cuántos son en tu caso.
 
-### ¿Afecta el internet de mi casa o de la oficina?
+### ¿Se puede quitar el límite de datos compartidos?
 
-No deberías notar ninguna diferencia. Es casi el mismo número que traen de fábrica los celulares y los Mac, que es 64.
+El límite hace parte del plan que contrataste. Para tener más, habla con tu operador: puede ofrecerte más datos o un plan que comparta más.
 
-### ¿Tengo que cambiar algo en el celular?
+### ¿Qué hago si se me acabaron los datos para compartir?
 
-No. El cambio se hace solo en el computador.
+Mira en la app qué día se renuevan y si puedes comprar más. Mientras tanto, usa otra red en el computador.
 
-### ¿Sirve si conecto varios computadores al celular?
+### ¿Mi computador deja de actualizarse?
 
-Sí, pero hay que hacerlo en cada uno.
+Algunas actualizaciones de Windows no se instalan solas en esa conexión. Conéctate cada tanto a otra red y deja que se instalen, porque protegen tu computador.
 
-### ¿Y si entre el celular y el computador hay otro aparato, como un repetidor o un router?
+### ¿Tengo que repetirlo cada vez?
 
-El número puede ser otro. La guía completa explica [cuál usar](README.md#qué-valor-de-ttl-usar).
+La opción se activa en cada red. Si cambias de celular, o a veces usas cable y a veces Wi-Fi, actívala también allí.
+
+### ¿Por qué la opción aparece en gris?
+
+Puede que la controle la empresa o la institución dueña del computador. Pídele ayuda a quien lo administra.
+
+### ¿Cómo lo deshago?
+
+Entra al mismo lugar y desactiva **Conexión de uso medido**.
 
 ## ¿Quién hizo esta guía?
 
-**Jovanny Medina Cifuentes** es Analista de Sistemas y Desarrollador de Software en Cali, Colombia, y desarrolla software para empresas desde el año 2000. Como analista, primero entiende qué pasa y por qué; después lo resuelve y lo comprueba donde se usa. Programa con los datos del celular, compartidos al portátil, para notar la lentitud antes que sus clientes.
+**Jovanny Medina Cifuentes** es Analista de Sistemas y Desarrollador de Software en Cali, Colombia, y desarrolla software para empresas desde el año 2000. Como analista, primero entiende qué pasa y por qué; después busca la solución más sencilla. Programa con los datos del celular, compartidos al portátil, para notar la lentitud antes que sus clientes.
 
-Más sobre su trabajo en [Jovanny.CO](https://www.jovanny.co).
+Más sobre su trabajo en [Jovanny.CO](https://www.jovanny.co). Si te interesa la parte técnica de compartir datos, está en la [guía del TTL](README.md).
 
 ---
 
-Esto no es asesoría legal: ante una duda sobre tu plan, revisa sus términos y condiciones.
+Los pasos de Windows siguen la [página de Microsoft sobre conexiones de uso medido](https://support.microsoft.com/es-es/windows/experience/connectivity-networking/metered-connections-in-windows).
 
 Licencia [CC BY 4.0](LICENSE): puedes compartir y adaptar esta guía dando crédito a [Jovanny Medina Cifuentes](#quién-hizo-esta-guía). Los datos para citarla están en [`CITATION.cff`](CITATION.cff).
-
-[![Jovanny.CO: Si ping marca TTL=65, el ajuste queda guardado y siempre puedes volver](assets/brand/guia-facil-ttl-windows-jovanny-co-footer.png)](README.md)
