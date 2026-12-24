@@ -47,7 +47,7 @@ Abro el compu, tengo entrega...
 Ilimitado, ilimitado...
 ¡hasta que toca compartir!
 Once y cincuenta y nueve,
-¡y la tarea a medio subir!
+¡y el trabajo a medio subir!
 
 [Verse 2]
 «Profe, se me fue el internet»... (¡ajá!)
