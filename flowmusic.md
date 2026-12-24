@@ -18,12 +18,13 @@ melodía corta, fácil de cantar a la primera. Voz joven, cercana y muy
 clara; un grupo de amigos canta los coros. Mucho aire entre las frases.
 
 [0:00 - 0:05] El gancho de una, casi a capela.
-[0:05 - 0:20] Entra el ritmo suave; la voz se queja con cariño.
-[0:20 - 0:30] Coro con todo, para cantar en grupo.
-[0:30 - 0:40] Baja la música; la voz aconseja como un buen amigo.
-[0:40 - 0:50] Vuelve el coro, más grande.
-[0:50 - 0:55] La voz pregunta sola; el grupo entero responde con fuerza y
-golpe final seco, sin fade out.
+[0:05 - 0:15] Entra el ritmo suave; la voz se queja con cariño.
+[0:15 - 0:25] Coro con todo, para cantar en grupo.
+[0:25 - 0:40] Baja la música; la voz da su excusa, el grupo contesta un
+«¡ajá!» burlón y luego viene el consejo de amigo.
+[0:40 - 0:50] Vuelve el coro, más grande, y se corta de golpe.
+[0:50 - 0:55] Habla un profesor, serio y cómico, sobre el ritmo; golpe
+final seco, sin fade out.
 
 Lyrics:
 [Intro]
@@ -43,17 +44,19 @@ Ilimitado, ilimitado... (¡ay, ay!)
 ¡y la tarea a medio subir!
 
 [Verse 2]
+«Profe, se me fue el internet»... (¡ajá!)
+¡Esa excusa nadie la cree ya!
 Que el celu y el compu hagan las paces:
-copias y pegas, ¡tú lo haces! (¡tú lo haces!)
+copias y pegas, ¡tú lo haces!
 
 [Chorus]
 Ilimitado, ilimitado... (¡ay, ay!)
 ¡hasta que toca compartir!
 Ilimitado, ilimitado... (¡ay, ay!)
-¡te cuento lo que descubrí!
+¡y el profe me contesta así!
 
 [Outro]
-¿Te dejó sin conexión?
+¡Menos excusas y más atención!
 ¡El enlace está en la descripción!
 ```
 
@@ -78,7 +81,7 @@ Guía de Jovanny Medina Cifuentes, Analista de Sistemas · https://www.jovanny.c
 #DatosIlimitados #CompartirDatos #Estudiantes
 
 Primer comentario, fijado
-¿A ti en qué momento te dejó? A mí, en plena entrega.
+¿Qué excusa le diste al profe? A mí no me creyó la del internet.
 ```
 
 ## Qué revisar al oírla
