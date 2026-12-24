@@ -2,9 +2,11 @@
 
 Por [Jovanny Medina Cifuentes](#quién-hizo-esta-guía), Analista de Sistemas y Desarrollador de Software · Cali, Colombia
 
-Muchos planes tienen dos cuentas: los datos que usas en el celular y los que compartes con otros equipos. Aunque la primera sea ilimitada, la segunda suele tener un tope.
+Estás en una reunión, te toca hablar y el portátil se queda sin internet. Miras el celular y ahí todo funciona, porque tu plan es ilimitado. Lo que se acabó fueron los datos para compartir.
 
-El computador puede gastar esa segunda cuenta muy rápido, porque descarga cosas sin que se lo pidas. Con estos cuatro pasos te rinde más. Sirven en Windows 10 y 11, y no se instala nada.
+Muchos planes tienen dos cuentas: los datos que usas en el celular y los que compartes con otros equipos. Aunque la primera sea ilimitada, la segunda suele tener un tope. El computador puede gastarla muy rápido, porque descarga cosas sin que se lo pidas.
+
+Con estos cuatro pasos te rinde más. Sirven en Windows 10 y 11, y no se instala nada.
 
 ## Paso a paso
 
@@ -26,7 +28,7 @@ Windows lo llama **conexión de uso medido**. Con esa opción activa, reduce lo 
 
 ### 3. Deja lo pesado para otra red
 
-Lo que más gasta suele ser el video. Por ejemplo, Netflix usa [hasta 3 GB por hora](https://help.netflix.com/es/node/87) en alta definición y hasta 0,7 GB en calidad media. Con 60 GB para compartir, eso son unas 20 horas en alta o unas 85 en media.
+Lo que más gasta suele ser el video. Una hora puede usar hasta 3 GB en alta definición y hasta 0,7 GB en calidad media. Con 60 GB para compartir, eso son unas 20 horas en alta o unas 85 en media.
 
 - Baja la calidad del video cuando uses los datos del celular.
 - Guarda las descargas grandes, los juegos y las copias de seguridad para el Wi-Fi de la casa o la oficina.
@@ -43,7 +45,7 @@ La opción **Conexión de uso medido** debe quedar activada. Luego compara tu sa
 
 ### ¿Por qué mi plan ilimitado tiene pocos datos para compartir?
 
-Porque «ilimitado» suele referirse a lo que usas en el propio celular. Por ejemplo, una oferta de Claro de febrero de 2026 incluía navegación libre y «hasta 60GB para compartir internet con otros dispositivos» ([condiciones de la oferta](https://www.claro.com.co/portal/co/recursos_contenido/pdf/terminos-y-condiciones-plan-promocional-ilimitado-cliente-todo-claro.pdf)). Las condiciones de tu plan dicen cuántos son en tu caso.
+Porque «ilimitado» suele referirse a lo que usas en el propio celular. Lo que compartes con otros equipos va en una cuenta aparte, con su propio tope. Las condiciones de tu plan dicen cuánto es.
 
 ### ¿Se puede quitar el límite de datos compartidos?
 
@@ -61,9 +63,9 @@ Algunas actualizaciones de Windows no se instalan solas en esa conexión. Conéc
 
 La opción se activa en cada red. Si cambias de celular, o a veces usas cable y a veces Wi-Fi, actívala también allí.
 
-### ¿Por qué la opción aparece en gris?
+### ¿Y si no encuentro la opción o aparece en gris?
 
-Puede que la controle la empresa o la institución dueña del computador. Pídele ayuda a quien lo administra.
+Los nombres pueden cambiar un poco según la versión de Windows: la [ayuda de Microsoft](https://support.microsoft.com/es-es/windows/experience/connectivity-networking/metered-connections-in-windows) muestra dónde está. Si aparece en gris, puede que la controle la empresa o la institución dueña del computador. Pídele ayuda a quien lo administra.
 
 ### ¿Cómo lo deshago?
 
@@ -76,7 +78,5 @@ Entra al mismo lugar y desactiva **Conexión de uso medido**.
 Más sobre su trabajo en [Jovanny.CO](https://www.jovanny.co). Si te interesa la parte técnica de compartir datos, está en la [guía del TTL](README.md).
 
 ---
-
-Los pasos de Windows siguen la [página de Microsoft sobre conexiones de uso medido](https://support.microsoft.com/es-es/windows/experience/connectivity-networking/metered-connections-in-windows).
 
 Licencia [CC BY 4.0](LICENSE): puedes compartir y adaptar esta guía dando crédito a [Jovanny Medina Cifuentes](#quién-hizo-esta-guía). Los datos para citarla están en [`CITATION.cff`](CITATION.cff).

@@ -16,7 +16,7 @@ Compartir los datos del celular con el computador tiene un detalle: el operador 
 
 Para que el tráfico del computador llegue a la red del operador con el mismo TTL que el del celular, y ese valor sea igual para los dos.
 
-En Colombia, los planes pospago «ilimitados» suelen serlo para el uso del propio celular, pero fijan un cupo aparte para compartir datos con otros equipos: en 2026, [Selectra](https://selectra.com.co/internet-hogar/portatil) (actualizado el 23/04/2026) reporta un tope de 100 GB mensuales para el uso compartido en Claro, Movistar, Tigo y ETB. Para aplicar ese cupo, el operador tiene que distinguir el tráfico del celular del de los equipos conectados a él, y una de las señales más simples es el TTL.
+En Colombia, los planes pospago «ilimitados» suelen serlo para el uso del propio celular, pero fijan un cupo aparte para compartir datos con otros equipos. Para aplicar ese cupo, el operador tiene que distinguir el tráfico del celular del de los equipos conectados a él, y una de las señales más simples es el TTL.
 
 El ajuste sirve para trabajar desde el portátil con los datos del celular: teletrabajo, viajes, lugares sin conexión fija o, como en mi caso, programar con datos móviles para notar la lentitud antes que los clientes.
 

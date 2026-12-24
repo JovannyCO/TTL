@@ -2,7 +2,7 @@
 
 Todo lo que se necesita para crearla en [Flow Music](https://www.flowmusic.app) con Lyria 4. Lleva a la [guía fácil](compartir-datos-ilimitados-computador.md) a quien tiene datos ilimitados, pero pocos para compartir con el portátil.
 
-El chiste está en el contraste: ilimitados en el celular, contados en el portátil. El culpable es el portátil, que descarga sin preguntar; nunca el operador.
+El problema es quedarse sin internet en plena reunión con un plan que dice «ilimitado». El chiste está en el contraste: ilimitados en el celular, contados en el portátil. No hay culpables, y menos el operador.
 
 ## Prompt
 
@@ -18,7 +18,7 @@ introducción.
 
 [0:00 - 0:10] Bolero: la primera línea, muy orgullosa; la segunda, decepcionada.
 [0:10 - 0:20] Golpe seco y entra el dembow; la voz cuenta lo que le pasó.
-[0:20 - 0:30] Entra todo, muy pegajoso; el grupo grita «que rindan».
+[0:20 - 0:30] Entra todo, muy pegajoso; el grupo grita «se me acabaron».
 [0:30 - 0:40] Baja la música; la voz habla de cerca, con confianza.
 [0:40 - 0:45] Voz hablada, con picardía, y golpe final seco, sin fade out.
 
@@ -28,35 +28,35 @@ Plan de datos ilimitados... (¡ilimitados!)
 ¡y en el portátil, bien contados! (¡contados!)
 
 [Verse]
-Abro el portátil pa' trabajar
-y él solito se pone a actualizar.
-Pongo la serie, ¡capítulo final!...
-¡y no me queda un mega ni pa' llorar!
+Abro el portátil, tengo reunión,
+me toca hablar... ¡y se fue la conexión!
+Todos me esperan, ¿qué voy a decir?
+¡Que son ilimitados... menos pa' compartir!
 
 [Chorus]
-¡Que rindan, que rindan! (¡que rindan!)
-Los datos que compartes, ¡que rindan!
-Un botón en Windows y ya verás (¡ya verás!):
-¡menos descargas que no pediste jamás!
+¡Se me acabaron! (¡se me acabaron!)
+¡Los datos pa' compartir se me acabaron!
+La serie y el trabajo a medias quedaron (¡quedaron!),
+¡y en el celular siguen ilimitados!
 
 [Bridge]
-Cuatro pasos, sin instalar nada,
-la guía es gratis y está explicada
-pa' quien no sabe de computación.
-¡El enlace está en la descripción! (¡en la descripción!)
+En Windows hay un botón pa' que rindan más,
+cuatro pasos fáciles, y ya está.
+No hay que saber de computación:
+¡el enlace está en la descripción! (¡en la descripción!)
 
 [Outro]
-¿Ilimitados... y contados? Enlace en la descripción.
+¿Se te acabaron? Enlace en la descripción.
 ```
 
 ## Para publicarla
 
 ```text
 Título
-Plan de datos ilimitados... ¿y en el portátil?
+Se me acabaron los datos para compartir (y mi plan es ilimitado)
 
 Texto en pantalla, primer segundo
-Ilimitados en el celular. ¿Y en el portátil?
+¿Ilimitados... y se te acabaron?
 
 Descripción
 Haz que te rindan los datos para compartir. Guía fácil y gratis, en 4 pasos:
@@ -67,7 +67,7 @@ Por Jovanny Medina Cifuentes, Analista de Sistemas y Desarrollador de Software.
 
 ## Qué revisar al oírla
 
-- Se entienden a la primera «ilimitados», «contados», «que rindan» y «descripción».
+- Se entienden a la primera «ilimitados», «se me acabaron», «compartir» y «descripción».
 - La voz empieza en el primer segundo y la última palabra es «descripción».
 - Dura cerca de 45 segundos, que es lo mínimo de Lyria 4: puede salir un poco más larga.
 - Da risa sin burlarse de nadie, y no promete datos gratis ni compartir sin límite. Si se cambia un verso, eso se conserva.
