@@ -1,81 +1,112 @@
-# ¿Tienes datos ilimitados, pero pocos para compartir con tu computador? Haz que te rindan
+# ¿Tienes datos ilimitados, pero pocos para compartir con tu computador? Guía fácil para Windows
 
 Por [Jovanny Medina Cifuentes](#quién-hizo-esta-guía), Analista de Sistemas y Desarrollador de Software · Cali, Colombia
 
-Estás en una reunión, te toca hablar y el portátil se queda sin internet. Miras el celular y ahí todo funciona, porque tu plan es ilimitado. Lo que se acabó fueron los datos para compartir.
+Son las 11:59 de la noche. La tarea está lista, le das a enviar y el computador se queda sin internet. Miras el celular y ahí todo funciona, porque tu plan es ilimitado. Lo que se acabó fueron los datos para compartir.
 
-Muchos planes tienen dos cuentas: los datos que usas en el celular y los que compartes con otros equipos. Aunque la primera sea ilimitada, la segunda suele tener un tope. El computador puede gastarla muy rápido, porque descarga cosas sin que se lo pidas.
+**La idea:** el celular y el computador les ponen un número distinto a los datos que envían. Aquí pones tu computador al mismo son del celular, para que los dos lleguen a la red con el mismo número. Son cuatro pasos de copiar y pegar, no se instala nada y se puede deshacer.
 
-Con estos cuatro pasos te rinde más. Sirven en Windows 10 y 11, y no se instala nada.
+**Qué hace y qué no:** iguala ese número, que los técnicos llaman TTL. No te da más datos para compartir ni cambia tu plan: úsalo dentro de lo que tu plan permite.
+
+## ¿Esta guía es para ti?
+
+Sí, si cumples las tres condiciones:
+
+- Tu computador tiene Windows 10 o Windows 11.
+- Lo conectas directo al celular, por cable o por zona Wi-Fi. Esa zona también se llama punto de acceso, *hotspot* o, en iPhone, «Compartir Internet».
+- Puedes instalar programas en él. Si es prestado, del colegio o del trabajo, pídele permiso a quien lo administra.
 
 ## Paso a paso
 
-### 1. Mira cuántos datos para compartir te quedan
+### 1. Abre la ventana de comandos como administrador
 
-Abre la app de tu operador y busca **datos para compartir**. Anota cuántos te quedan y qué día se renuevan.
+1. Haz clic derecho en el botón **Inicio** de Windows.
+2. Elige **Terminal (Administrador)**. En Windows 10 se llama **Windows PowerShell (Administrador)**.
+3. Windows pregunta si permites hacer cambios en el dispositivo. Elige **Sí**.
 
-Si no los encuentras, pregúntale a tu operador: «¿Cuántos datos puedo compartir y qué pasa cuando se acaban?».
+Se abre una ventana para escribir texto. Es normal que se vea tan sencilla.
 
-### 2. Dile a Windows que esa conexión es limitada
+### 2. Pega el primer comando
 
-Windows lo llama **conexión de uso medido**. Con esa opción activa, reduce lo que descarga por su cuenta, como algunas actualizaciones y la sincronización de aplicaciones.
+Copia esta línea, pégala en la ventana con **Ctrl + V** y presiona **Enter**:
 
-1. Conecta el computador a los datos del celular, como siempre.
-2. Abre **Configuración** y entra a **Red e Internet**.
-3. Elige **Wi-Fi**. Si conectas el celular por cable, elige **Ethernet**.
-4. Haz clic en la red a la que estás conectado.
-5. Activa **Conexión de uso medido**.
+```powershell
+netsh int ipv4 set glob defaultcurhoplimit=65
+```
 
-### 3. Deja lo pesado para otra red
+Si salió bien, responde **Aceptar** u **Ok**.
 
-Lo que más gasta suele ser el video. Una hora puede usar hasta 3 GB en alta definición y hasta 0,7 GB en calidad media. Con 60 GB para compartir, eso son unas 20 horas en alta o unas 85 en media.
+### 3. Pega el segundo comando
 
-- Baja la calidad del video cuando uses los datos del celular.
-- Guarda las descargas grandes, los juegos y las copias de seguridad para el Wi-Fi de la casa o la oficina.
+Haz lo mismo con esta línea. Son dos porque internet usa dos tipos de direcciones, IPv4 e IPv6, y cada uno guarda su propio número:
 
-### 4. Si no te alcanzan, busca un plan que comparta más
+```powershell
+netsh int ipv6 set glob defaultcurhoplimit=65
+```
 
-Compara cuántos datos deja **compartir** cada plan, no solo si dice «ilimitado». Si trabajas o estudias todos los días en el computador, ese es el número que te importa.
+### 4. Comprueba que quedó
 
-## ¿Cómo sé que funcionó?
+En la misma ventana, pega esta línea y presiona **Enter**:
 
-La opción **Conexión de uso medido** debe quedar activada. Luego compara tu saldo para compartir después de unos días de uso normal. Cuánto te rinde depende de lo que hagas en el computador.
+```powershell
+ping 127.0.0.1
+```
+
+Salen varias líneas parecidas. Si terminan en **TTL=65**, ya quedó: puedes cerrar la ventana.
+
+## ¿Y si algo no sale bien?
+
+- **Dice que necesitas permisos o ejecutar como administrador:** cierra la ventana y repite desde el paso 1. Fíjate en elegir la opción que dice **(Administrador)**.
+- **Termina en TTL=128:** el cambio no se guardó. Repite los pasos 1 y 2, y revisa que copiaste la línea completa.
+- **No aparece la opción de administrador o Windows pide una contraseña que no tienes:** tu usuario no tiene ese permiso. Pídele ayuda a quien administra el computador.
+
+## ¿Cómo lo deshago?
+
+Abre la ventana como en el paso 1 y pega estas dos líneas, una por una. Dejan Windows con su número original:
+
+```powershell
+netsh int ipv4 set glob defaultcurhoplimit=128
+```
+
+```powershell
+netsh int ipv6 set glob defaultcurhoplimit=128
+```
 
 ## Preguntas frecuentes
 
 ### ¿Por qué mi plan ilimitado tiene pocos datos para compartir?
 
-Porque «ilimitado» suele referirse a lo que usas en el propio celular. Lo que compartes con otros equipos va en una cuenta aparte, con su propio tope. Las condiciones de tu plan dicen cuánto es.
-
-### ¿Se puede quitar el límite de datos compartidos?
-
-El límite hace parte del plan que contrataste. Para tener más, habla con tu operador: puede ofrecerte más datos o un plan que comparta más.
+Porque muchos planes tienen dos cuentas: los datos que usas en el celular y los que compartes con otros equipos. «Ilimitado» suele referirse solo a la primera.
 
 ### ¿Qué hago si se me acabaron los datos para compartir?
 
-Mira en la app qué día se renuevan y si puedes comprar más. Mientras tanto, usa otra red en el computador.
+Mira en la app de tu operador qué día se renuevan y si puedes comprar más. Para una entrega urgente, envíala desde el celular o usa otra red.
 
-### ¿Mi computador deja de actualizarse?
+### ¿Se puede quitar el límite de datos compartidos?
 
-Algunas actualizaciones de Windows no se instalan solas en esa conexión. Conéctate cada tanto a otra red y deja que se instalen, porque protegen tu computador.
+El límite hace parte de tu plan, y esta guía no lo quita. Si necesitas más, pregunta por un plan que comparta más.
+
+### ¿Por qué el número es 65?
+
+El celular usa 64 y le resta 1 a todo lo que pasa por él. Si el computador usa 65, sus datos salen del celular con 64, igual que los del celular.
 
 ### ¿Tengo que repetirlo cada vez?
 
-La opción se activa en cada red. Si cambias de celular, o a veces usas cable y a veces Wi-Fi, actívala también allí.
+No. Windows lo guarda, también después de reiniciar. Si tienes dudas, repite el paso 4.
 
-### ¿Y si no encuentro la opción o aparece en gris?
+### ¿Afecta el internet de mi casa?
 
-Los nombres pueden cambiar un poco según la versión de Windows: la [ayuda de Microsoft](https://support.microsoft.com/es-es/windows/experience/connectivity-networking/metered-connections-in-windows) muestra dónde está. Si aparece en gris, puede que la controle la empresa o la institución dueña del computador. Pídele ayuda a quien lo administra.
+No deberías notar ninguna diferencia. Es casi el mismo número que traen de fábrica los celulares.
 
-### ¿Cómo lo deshago?
+### ¿Tengo que cambiar algo en el celular?
 
-Entra al mismo lugar y desactiva **Conexión de uso medido**.
+No. El cambio se hace solo en el computador. Si conectas varios, se hace en cada uno.
 
 ## ¿Quién hizo esta guía?
 
-**Jovanny Medina Cifuentes** es Analista de Sistemas y Desarrollador de Software en Cali, Colombia, y desarrolla software para empresas desde el año 2000. Como analista, primero entiende qué pasa y por qué; después busca la solución más sencilla. Programa con los datos del celular, compartidos al portátil, para notar la lentitud antes que sus clientes.
+**Jovanny Medina Cifuentes** es Analista de Sistemas y Desarrollador de Software en Cali, Colombia, y desarrolla software para empresas desde el año 2000. Como analista, primero entiende qué pasa y por qué; después lo resuelve y lo explica fácil. Programa con los datos del celular, compartidos al portátil, para notar la lentitud antes que sus clientes.
 
-Más sobre su trabajo en [Jovanny.CO](https://www.jovanny.co). Si te interesa la parte técnica de compartir datos, está en la [guía del TTL](README.md).
+Más sobre su trabajo en [Jovanny.CO](https://www.jovanny.co). La explicación técnica, con Linux y otros casos, está en la [guía del TTL](README.md).
 
 ---
 

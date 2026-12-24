@@ -6,7 +6,7 @@ Programaba con fibra óptica y me pasaba lo clásico: «en mi computador funcion
 
 Compartir los datos del celular con el computador tiene un detalle: el operador puede distinguir los datos que usa el celular de los que usa el computador conectado a él, y hay planes con un cupo aparte para compartir. Esta guía explica en palabras sencillas cómo los distingue y, paso a paso, cómo ajustar el valor que cambia entre unos y otros —el **TTL** en IPv4 y el **Hop Limit** en IPv6— cuando compartes datos por zona Wi-Fi, punto de acceso, *hotspot* o *tethering* (en iPhone se llama [«Compartir Internet»](https://support.apple.com/es-co/111785)). Cubre Windows 10 y 11, Linux y WSL2.
 
-¿Tienes datos ilimitados, pero pocos para compartir con tu computador? Si no eres de sistemas, empieza por la [guía fácil para que te rindan](compartir-datos-ilimitados-computador.md).
+¿Tienes datos ilimitados, pero pocos para compartir con tu computador? Si no eres de sistemas, empieza por la [guía fácil para Windows, de copiar y pegar](compartir-datos-ilimitados-computador.md).
 
 > **En corto:** cada paquete lleva un número, el TTL, que permite distinguir los datos del celular de los del computador. El celular sale a internet con TTL 64 y le resta 1 a todo lo que reenvía; si el computador sale con 65, a la red del operador le llega 64 desde los dos.
 
