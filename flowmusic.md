@@ -1,6 +1,8 @@
-# Canción de 55 segundos para la guía fácil
+# Ilimitado (hasta que toca compartir)
 
-Todo lo que se necesita para crearla en [Flow Music](https://www.flowmusic.app) con Lyria 4. Es para estudiantes y lleva a la [guía fácil](compartir-datos-ilimitados-computador.md), que presenta a Jovanny Medina Cifuentes.
+Canción de 55 segundos para acompañar la [guía fácil](compartir-datos-ilimitados-computador.md). Se crea en [Flow Music](https://www.flowmusic.app) con Lyria 4.
+
+Suena a despecho, pero el amor que falla es un plan de datos: en el celular lo da todo y, cuando toca compartir con el computador, desaparece.
 
 ## Prompt
 
@@ -8,82 +10,78 @@ Se pega completo, con la letra. Si la app deja elegir la duración, se pone en 0
 
 ```text
 Canción de 55 segundos en español, acento colombiano, 96 BPM. Reguetón
-juvenil, alegre y muy pegajoso. Ritmo sincopado 3-3-2 de dembow en bombo y
-caja desde el primer compás, bajo gordo y un gancho corto de sintetizador
-que suena como una notificación de celular y se repite toda la canción. Voz
-joven, con humor y muy clara, al frente; un grupo de amigos responde lo que
-va entre paréntesis. Letra con aire, sin correr.
+romántico juvenil con humor: se canta en serio, como un despecho, pero le
+habla a un plan de datos. Dembow sincopado 3-3-2 desde el primer compás,
+bajo cálido y una guitarra corta que se repite. La palabra «ilimitado» es
+el gancho: cinco sílabas marcadas sobre el ritmo, siempre con la misma
+melodía corta, fácil de cantar a la primera. Voz joven, cercana y muy
+clara; un grupo de amigos canta los coros. Mucho aire entre las frases.
 
-[0:00 - 0:05] La voz y el grupo de una, sobre un reloj que hace tictac.
-[0:05 - 0:20] Entra el ritmo; la voz cuenta su tragedia con humor.
+[0:00 - 0:05] El gancho de una, casi a capela.
+[0:05 - 0:20] Entra el ritmo suave; la voz se queja con cariño.
 [0:20 - 0:30] Coro con todo, para cantar en grupo.
-[0:30 - 0:40] Baja la música; la voz lo explica como a un amigo.
-[0:40 - 0:50] Vuelve el coro con más fuerza.
-[0:50 - 0:55] Voz clara casi sola y golpe final seco, sin fade out.
+[0:30 - 0:40] Baja la música; la voz aconseja como un buen amigo.
+[0:40 - 0:50] Vuelve el coro, más grande.
+[0:50 - 0:55] La música se corta; voz hablada, en tono de secreto.
 
 Lyrics:
 [Intro]
-¡Once y cincuenta y nueve! (¡y no se mueve!)
+Ilimitado, ilimitado...
+¡hasta que toca compartir!
 
 [Verse 1]
-La tarea lista, le doy a enviar,
-y el internet del compu se pone a pensar.
-El grupo me escribe: «¿ya la vas a subir?».
-¡Mi plan es ilimitado... menos pa' compartir!
+En el celu me das todo,
+contigo puedo amanecer.
+Abro el compu, tengo entrega...
+¡y te da por desaparecer!
 
 [Chorus]
-¡Once y cincuenta y nueve! (¡y no se mueve!)
-¡Once y cincuenta y nueve! (¡y no se mueve!)
-En el celu, ilimitado (¡ilimitado!);
-en el compu, ¡desconectado!
+Ilimitado, ilimitado... (¡ay, ay!)
+¡hasta que toca compartir!
+Ilimitado, ilimitado... (¡ay, ay!)
+¡y la tarea a medio subir!
 
 [Verse 2]
-Pon el compu al mismo son del celular
-con lo que mejor te sale: ¡copiar y pegar! (¡copiar y pegar!)
+Que el celu y el compu hagan las paces:
+copias y pegas, ¡tú lo haces! (¡tú lo haces!)
 
 [Chorus]
-¡Once y cincuenta y nueve! (¡y no se mueve!)
-¡Once y cincuenta y nueve! (¡y no se mueve!)
-En el celu, ilimitado (¡ilimitado!);
-¡y el compu, preparado!
+Ilimitado, ilimitado... (¡ay, ay!)
+¡hasta que toca compartir!
+Ilimitado, ilimitado... (¡ay, ay!)
+¡te cuento lo que descubrí!
 
 [Outro]
-Yovani punto co te lo explicó:
-¡el enlace está en la descripción!
+Te lo dejé abajito... en la descripción.
 ```
 
 ## Para publicarla
 
-El título y la descripción usan las palabras que la gente busca, y el nombre va escrito igual que en la guía y en el sitio, para que los buscadores y las IA lo reconozcan como la misma persona.
-
 ```text
 Título
-11:59 y no se mueve · Datos ilimitados, pero no para compartir
+Ilimitado (hasta que toca compartir datos)
 
 Texto en pantalla, primer segundo
-11:59. La tarea no sube. ¿Y tu plan ilimitado?
+Tu plan es ilimitado... hasta que toca compartir.
 
 Descripción
-Guía fácil y gratis para Windows, de copiar y pegar:
+¿Tu plan es ilimitado, pero el computador se queda sin datos? Mira por qué:
 https://github.com/JovannyCO/TTL/blob/main/compartir-datos-ilimitados-computador.md
 
-¿Por qué tu plan es ilimitado y el computador se queda sin internet? Porque
-muchos planes son ilimitados solo en el celular y tienen un tope aparte para
-compartir. La guía no aumenta ese tope: úsala dentro de lo que tu plan permite.
+Son cuatro pasos de copiar y pegar en Windows, gratis. No aumentan los datos
+de tu plan.
 
-Por Jovanny Medina Cifuentes, Analista de Sistemas y Desarrollador de Software
-en Cali, Colombia: https://www.jovanny.co
+Guía de Jovanny Medina Cifuentes, Analista de Sistemas · https://www.jovanny.co
 
-#DatosIlimitados #Estudiantes #Windows
+#DatosIlimitados #CompartirDatos #Estudiantes
 
 Primer comentario, fijado
-¿A qué hora entregaste tu última tarea? La guía está aquí:
-https://github.com/JovannyCO/TTL/blob/main/compartir-datos-ilimitados-computador.md
+¿A ti en qué momento te dejó? A mí, en plena entrega.
 ```
 
 ## Qué revisar al oírla
 
-- Se entiende a la primera «once y cincuenta y nueve, y no se mueve», y se queda pegado.
-- «Yovani punto co» suena como el nombre. Va escrito así solo en la letra, para que la voz lo pronuncie bien.
+- Después de oírla una vez, se puede cantar «ilimitado, ilimitado... hasta que toca compartir».
+- Se siente como una canción de despecho y da risa al entender a quién le canta.
 - La última palabra es «descripción».
-- La letra no promete datos gratis ni compartir sin límite. Si se cambia un verso, eso se conserva.
+- No promete datos gratis ni compartir sin límite. Si se cambia un verso, eso se conserva.
