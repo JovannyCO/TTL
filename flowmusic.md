@@ -9,23 +9,27 @@ Suena a despecho, pero el amor que falla es un plan de datos: en el celular lo d
 Se pega completo, con la letra. Si la app deja elegir la duración, se pone en 0:55.
 
 ```text
-Canción de 55 segundos en español, acento colombiano, 96 BPM. Reguetón
+Canción de 55 segundos en español, acento colombiano, 100 BPM. Reguetón
 romántico juvenil con humor: se canta en serio, como un despecho, pero le
-habla a un plan de datos. Dembow sincopado 3-3-2 desde el primer compás,
-bajo cálido y una guitarra corta que se repite. La palabra «ilimitado» es
-el gancho: cinco sílabas marcadas sobre el ritmo, siempre con la misma
-melodía corta, fácil de cantar a la primera. Voz joven, cercana y muy
-clara; un grupo de amigos canta los coros. Mucho aire entre las frases.
+habla a un plan de datos. Lo pegajoso es el ritmo «tumpa, tumpa»: dembow de
+batería, bombo-caja-bombo-caja con acento 3-3-2, seco, adelante en la mezcla
+y constante desde el primer segundo. Es sonido de batería: nadie lo canta.
+Encima, un motivo de guitarra de solo tres notas que se repite, un bajo
+pegado al bombo y repiques cortos de percusión entre frases. Voz joven,
+cercana y muy clara, que cae sobre el golpe y deja aire; un grupo de amigos
+responde lo que va entre paréntesis. La letra se canta tal como está, una
+sola vez y sin repetir el coro.
 
-[0:00 - 0:05] De una, casi a capela: la primera línea, muy orgullosa, como un
-anuncio; la segunda, decepcionada.
-[0:05 - 0:15] Entra el ritmo suave; la voz se queja con cariño.
-[0:15 - 0:25] Coro con todo; un reloj hace tictac en «once y cincuenta y nueve».
-[0:25 - 0:35] Baja la música, como una escena: el estudiante da su excusa, el
-grupo se burla con «¡ajá!» y contesta un profesor de voz grave, serio y
-cómico. En «se le cae al profe», la música se corta un instante.
-[0:35 - 0:45] Vuelve el coro, más grande y triunfal.
-[0:45 - 0:55] La voz aconseja como un buen amigo y luego imita el regaño del
+[0:00 - 0:05] Solo batería y voz, de una: la primera línea, muy orgullosa, como
+un anuncio; la segunda, decepcionada.
+[0:05 - 0:14] Entran el bajo y la guitarra; la voz se queja con cariño.
+[0:14 - 0:24] Coro con todo; un reloj hace tictac en «once y cincuenta y nueve».
+[0:24 - 0:36] Quedan batería y bajo, como una escena: el estudiante da su excusa,
+el grupo se burla con «¡ajá!» y contesta un profesor de voz grave, serio y
+cómico. La música se corta justo antes de «ni pa' llorar».
+[0:36 - 0:46] Sube la energía: ahora jura el profesor, el grupo le devuelve el
+«¡ajá!» y se ríe; la voz remata tranquila.
+[0:46 - 0:55] La voz aconseja como un buen amigo y luego imita el regaño del
 profesor; el grupo entero canta la última línea. Golpe final seco, sin fade out.
 
 Lyrics:
@@ -49,11 +53,11 @@ Once y cincuenta y nueve,
 «Profe, se me fue el internet»... (¡ajá!)
 «¡Menos excusas y más atención, ya!».
 Al otro día, clase virtual...
-¡y se le cae al profe, qué tal!
+¡y el profe sin un mega ni pa' llorar!
 
-[Chorus]
-Ilimitado, ilimitado...
-¡hasta que le tocó compartir!
+[Verse 3]
+«Muchachos, les juro que es verdad»... (¡ajá!)
+¡y el chat se murió de reír!
 Y yo, que no guardo rencores,
 ¡le conté lo que descubrí!
 
@@ -91,7 +95,7 @@ Primer comentario, fijado
 ## Qué revisar al oírla
 
 - «Plan de datos ilimitados» se entiende desde el primer segundo.
-- Después de oírla una vez, se puede cantar «ilimitado, ilimitado... hasta que toca compartir».
+- El ritmo va adelante desde el comienzo y dan ganas de seguirlo con la mano. El coro suena una sola vez. Si no, se genera otra vez.
 - Se siente como un despecho, y se entiende sin explicarla que al final le pasa lo mismo al profesor.
 - El profesor suena con otra voz; si sale con la del cantante, se pierde el chiste.
 - La última palabra es «descripción».
