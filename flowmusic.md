@@ -22,7 +22,8 @@ clara; un grupo de amigos canta los coros. Mucho aire entre las frases.
 [0:20 - 0:30] Coro con todo, para cantar en grupo.
 [0:30 - 0:40] Baja la música; la voz aconseja como un buen amigo.
 [0:40 - 0:50] Vuelve el coro, más grande.
-[0:50 - 0:55] La música se corta; voz hablada, en tono de secreto.
+[0:50 - 0:55] La voz pregunta sola; el grupo entero responde con fuerza y
+golpe final seco, sin fade out.
 
 Lyrics:
 [Intro]
@@ -52,7 +53,8 @@ Ilimitado, ilimitado... (¡ay, ay!)
 ¡te cuento lo que descubrí!
 
 [Outro]
-Te lo dejé abajito... en la descripción.
+¿Te dejó sin conexión?
+¡El enlace está en la descripción!
 ```
 
 ## Para publicarla
