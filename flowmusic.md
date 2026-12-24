@@ -17,7 +17,8 @@ el gancho: cinco sílabas marcadas sobre el ritmo, siempre con la misma
 melodía corta, fácil de cantar a la primera. Voz joven, cercana y muy
 clara; un grupo de amigos canta los coros. Mucho aire entre las frases.
 
-[0:00 - 0:05] El gancho de una, casi a capela.
+[0:00 - 0:05] De una, casi a capela: la primera línea, muy orgullosa, como un
+anuncio; la segunda, decepcionada.
 [0:05 - 0:15] Entra el ritmo suave; la voz se queja con cariño.
 [0:15 - 0:25] Coro con todo; un reloj hace tictac en «once y cincuenta y nueve».
 [0:25 - 0:35] Baja la música, como una escena: el estudiante da su excusa, el
@@ -29,8 +30,8 @@ profesor; el grupo entero canta la última línea. Golpe final seco, sin fade ou
 
 Lyrics:
 [Intro]
-Ilimitado, ilimitado...
-¡hasta que toca compartir!
+Plan de datos ilimitados... (¡ilimitados!)
+¡y en el portátil, bien contados! (¡contados!)
 
 [Verse 1]
 En el celu me das todo,
@@ -89,6 +90,7 @@ Primer comentario, fijado
 
 ## Qué revisar al oírla
 
+- «Plan de datos ilimitados» se entiende desde el primer segundo.
 - Después de oírla una vez, se puede cantar «ilimitado, ilimitado... hasta que toca compartir».
 - Se siente como un despecho, y se entiende sin explicarla que al final le pasa lo mismo al profesor.
 - El profesor suena con otra voz; si sale con la del cantante, se pierde el chiste.
