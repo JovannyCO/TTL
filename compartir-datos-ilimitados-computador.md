@@ -4,7 +4,7 @@
 
 Por [Jovanny Medina Cifuentes](#quién-hizo-esta-guía), Analista de Sistemas y Desarrollador de Software · Cali, Colombia
 
-Son las 11:59 de la noche. La tarea está lista, le das a enviar y el computador se queda sin internet. Miras el celular y ahí todo funciona, porque tu plan es ilimitado. Lo que se acabó fueron los datos para compartir.
+Son las 11:59 de la noche. El trabajo está listo, le das a enviar y el computador se queda sin internet. Miras el celular y ahí todo funciona, porque tu plan es ilimitado. Lo que se acabó fueron los datos para compartir.
 
 **La idea:** el celular y el computador les ponen un número distinto a los datos que envían. Aquí pones tu computador al mismo son del celular, para que los dos lleguen a la red con el mismo número. Son cuatro pasos de copiar y pegar, no se instala nada y se puede deshacer.
 

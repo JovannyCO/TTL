@@ -2,7 +2,7 @@
 
 Canción de 55 segundos para acompañar la [guía fácil](compartir-datos-ilimitados-computador.md). Se crea en [Flow Music](https://www.flowmusic.app) con Lyria 4.
 
-Suena a despecho, pero el amor que falla es un plan de datos: en el celular lo da todo y, cuando toca compartir con el computador, desaparece. El profesor no cree la excusa, hasta que en plena clase se le cae el internet a él.
+Suena a despecho, pero el amor que falla es un plan de datos: en el celular lo da todo y, cuando toca compartir con el computador, desaparece. El jefe no cree la excusa, hasta que en plena reunión se le cae el internet a él.
 
 ## Prompt
 
@@ -24,13 +24,13 @@ sola vez y sin repetir el coro.
 un anuncio; la segunda, decepcionada.
 [0:05 - 0:14] Entran el bajo y la guitarra; la voz se queja con cariño.
 [0:14 - 0:24] Coro con todo; un reloj hace tictac en «once y cincuenta y nueve».
-[0:24 - 0:36] Quedan batería y bajo, como una escena: el estudiante da su excusa,
-el grupo se burla con «¡ajá!» y contesta un profesor de voz grave, serio y
+[0:24 - 0:36] Quedan batería y bajo, como una escena: el empleado da su excusa,
+el grupo se burla con «¡ajá!» y contesta un jefe de voz grave, serio y
 cómico. La música se corta justo antes de «ni pa' llorar».
-[0:36 - 0:46] Sube la energía: ahora jura el profesor, el grupo le devuelve el
+[0:36 - 0:46] Sube la energía: ahora jura el jefe, el grupo le devuelve el
 «¡ajá!» y se ríe; la voz remata tranquila.
 [0:46 - 0:55] La voz aconseja como un buen amigo y luego imita el regaño del
-profesor; el grupo entero canta la última línea. Golpe final seco, sin fade out.
+jefe; el grupo entero canta la última línea. Golpe final seco, sin fade out.
 
 Lyrics:
 [Intro]
@@ -50,10 +50,10 @@ Once y cincuenta y nueve,
 ¡y el trabajo a medio subir!
 
 [Verse 2]
-«Profe, se me fue el internet»... (¡ajá!)
+«Jefe, se me fue el internet»... (¡ajá!)
 «¡Menos excusas y más atención, ya!».
-Al otro día, clase virtual...
-¡y el profe sin un mega ni pa' llorar!
+Al otro día, reunión virtual...
+¡y el jefe sin un mega ni pa' llorar!
 
 [Verse 3]
 «Muchachos, les juro que es verdad»... (¡ajá!)
@@ -64,7 +64,7 @@ Y yo, que no guardo rencores,
 [Outro]
 Que el celu y el compu hagan las paces:
 copias y pegas, ¡tú lo haces!
-Profe: ¡menos excusas y más atención!
+Jefe: ¡menos excusas y más atención!
 ¡El enlace está en la descripción!
 ```
 
@@ -89,14 +89,14 @@ Guía de Jovanny Medina Cifuentes, Analista de Sistemas · https://www.jovanny.c
 #DatosIlimitados #CompartirDatos #Estudiantes
 
 Primer comentario, fijado
-¿Qué excusa le diste al profe? A mí no me creyó la del internet.
+¿Qué excusa le diste al jefe? A mí no me creyó la del internet.
 ```
 
 ## Qué revisar al oírla
 
 - «Plan de datos ilimitados» se entiende desde el primer segundo.
 - El ritmo va adelante desde el comienzo y dan ganas de seguirlo con la mano. El coro suena una sola vez. Si no, se genera otra vez.
-- Se siente como un despecho, y se entiende sin explicarla que al final le pasa lo mismo al profesor.
-- El profesor suena con otra voz; si sale con la del cantante, se pierde el chiste.
+- Se siente como un despecho, y se entiende sin explicarla que al final le pasa lo mismo al jefe.
+- El jefe suena con otra voz; si sale con la del cantante, se pierde el chiste.
 - La última palabra es «descripción».
 - No promete datos gratis ni compartir sin límite. Si se cambia un verso, eso se conserva.
