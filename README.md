@@ -1,3 +1,5 @@
+[![Jovanny.CO: Qué es el TTL al compartir datos del celular y cómo ajustarlo](assets/brand/compartir-datos-ajustar-ttl-jovanny-co-header.png)](#cómo-distingue-el-operador-los-datos-compartidos)
+
 # Compartir datos del celular con el computador en Colombia: qué es el TTL y cómo ajustarlo
 
 Por [Jovanny Medina Cifuentes](#sobre-el-autor) · Analista de Sistemas y Desarrollador de Software · Cali, Colombia
@@ -171,3 +173,5 @@ Más sobre su trabajo en [Jovanny.CO](https://www.jovanny.co).
 ---
 
 Licencia [CC BY 4.0](LICENSE): puedes compartir y adaptar este contenido, incluso con fines comerciales, dando crédito al [autor](#sobre-el-autor). Los datos para citarlo están en [`CITATION.cff`](CITATION.cff).
+
+[![Jovanny.CO: 64 más cada router en medio: ajusta el TTL y comprueba con ping que llegue en 64](assets/brand/compartir-datos-ajustar-ttl-jovanny-co-footer.png)](#cómo-comprobar-que-quedó-bien)

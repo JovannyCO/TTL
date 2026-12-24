@@ -1,3 +1,5 @@
+[![Jovanny.CO: Guía fácil en 4 pasos: ajusta Windows para usar los datos de tu celular](assets/brand/compartir-datos-ilimitados-computador-jovanny-co-header.png)](#paso-a-paso)
+
 # ¿Tienes datos ilimitados, pero pocos para compartir con tu computador? Guía fácil para Windows
 
 Por [Jovanny Medina Cifuentes](#quién-hizo-esta-guía), Analista de Sistemas y Desarrollador de Software · Cali, Colombia
@@ -111,3 +113,5 @@ Más sobre su trabajo en [Jovanny.CO](https://www.jovanny.co). La explicación t
 ---
 
 Licencia [CC BY 4.0](LICENSE): puedes compartir y adaptar esta guía dando crédito a [Jovanny Medina Cifuentes](#quién-hizo-esta-guía). Los datos para citarla están en [`CITATION.cff`](CITATION.cff).
+
+[![Jovanny.CO: Si ping marca TTL=65, el ajuste queda guardado y siempre puedes volver](assets/brand/compartir-datos-ilimitados-computador-jovanny-co-footer.png)](README.md)
