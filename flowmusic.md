@@ -2,7 +2,7 @@
 
 Canción de 55 segundos para acompañar la [guía fácil](compartir-datos-ilimitados-computador.md). Se crea en [Flow Music](https://www.flowmusic.app) con Lyria 4.
 
-Suena a despecho, pero el amor que falla es un plan de datos: en el celular lo da todo y, cuando toca compartir con el computador, desaparece.
+Suena a despecho, pero el amor que falla es un plan de datos: en el celular lo da todo y, cuando toca compartir con el computador, desaparece. El profesor no cree la excusa, hasta que en plena clase se le cae el internet a él.
 
 ## Prompt
 
@@ -19,12 +19,13 @@ clara; un grupo de amigos canta los coros. Mucho aire entre las frases.
 
 [0:00 - 0:05] El gancho de una, casi a capela.
 [0:05 - 0:15] Entra el ritmo suave; la voz se queja con cariño.
-[0:15 - 0:25] Coro con todo, para cantar en grupo.
-[0:25 - 0:40] Baja la música; la voz da su excusa, el grupo contesta un
-«¡ajá!» burlón y luego viene el consejo de amigo.
-[0:40 - 0:50] Vuelve el coro, más grande, y se corta de golpe.
-[0:50 - 0:55] Habla un profesor, serio y cómico, sobre el ritmo; golpe
-final seco, sin fade out.
+[0:15 - 0:25] Coro con todo; un reloj hace tictac en «once y cincuenta y nueve».
+[0:25 - 0:35] Baja la música, como una escena: el estudiante da su excusa, el
+grupo se burla con «¡ajá!» y contesta un profesor de voz grave, serio y
+cómico. En «se le cae al profe», la música se corta un instante.
+[0:35 - 0:45] Vuelve el coro, más grande y triunfal.
+[0:45 - 0:55] La voz aconseja como un buen amigo y luego imita el regaño del
+profesor; el grupo entero canta la última línea. Golpe final seco, sin fade out.
 
 Lyrics:
 [Intro]
@@ -38,25 +39,27 @@ Abro el compu, tengo entrega...
 ¡y te da por desaparecer!
 
 [Chorus]
-Ilimitado, ilimitado... (¡ay, ay!)
+Ilimitado, ilimitado...
 ¡hasta que toca compartir!
-Ilimitado, ilimitado... (¡ay, ay!)
+Once y cincuenta y nueve,
 ¡y la tarea a medio subir!
 
 [Verse 2]
 «Profe, se me fue el internet»... (¡ajá!)
-¡Esa excusa nadie la cree ya!
-Que el celu y el compu hagan las paces:
-copias y pegas, ¡tú lo haces!
+«¡Menos excusas y más atención, ya!».
+Al otro día, clase virtual...
+¡y se le cae al profe, qué tal!
 
 [Chorus]
-Ilimitado, ilimitado... (¡ay, ay!)
-¡hasta que toca compartir!
-Ilimitado, ilimitado... (¡ay, ay!)
-¡y el profe me contesta así!
+Ilimitado, ilimitado...
+¡hasta que le tocó compartir!
+Y yo, que no guardo rencores,
+¡le conté lo que descubrí!
 
 [Outro]
-¡Menos excusas y más atención!
+Que el celu y el compu hagan las paces:
+copias y pegas, ¡tú lo haces!
+Profe: ¡menos excusas y más atención!
 ¡El enlace está en la descripción!
 ```
 
@@ -87,6 +90,7 @@ Primer comentario, fijado
 ## Qué revisar al oírla
 
 - Después de oírla una vez, se puede cantar «ilimitado, ilimitado... hasta que toca compartir».
-- Se siente como una canción de despecho y da risa al entender a quién le canta.
+- Se siente como un despecho, y se entiende sin explicarla que al final le pasa lo mismo al profesor.
+- El profesor suena con otra voz; si sale con la del cantante, se pierde el chiste.
 - La última palabra es «descripción».
 - No promete datos gratis ni compartir sin límite. Si se cambia un verso, eso se conserva.
