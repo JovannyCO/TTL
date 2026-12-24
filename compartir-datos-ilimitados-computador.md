@@ -1,23 +1,29 @@
 [![Jovanny.CO: Guía fácil en 4 pasos: ajusta Windows para usar los datos de tu celular](assets/brand/guia-facil-ttl-windows-jovanny-co-header.png)](#paso-a-paso)
 
-# ¿Datos ilimitados, pero se acabaron los de compartir? Guía fácil para Windows
+# ¿Pagas datos ilimitados, pero solo puedes compartir unos pocos con tu computador?
 
 Por [Jovanny Medina Cifuentes](#quién-hizo-esta-guía), Analista de Sistemas y Desarrollador de Software · Cali, Colombia
 
-Tu celular navega bien, pero el computador conectado a él va muy lento o se quedó sin internet. Suele pasar porque muchos planes de datos ilimitados lo son solo en el celular y traen un cupo aparte para compartir.
+Ya pagaste por datos ilimitados. En el celular lo son, pero en el computador, donde trabajas o estudias, te toca racionarlos o pagar otro internet.
 
-**En corto:** el operador puede distinguir tu computador por un número que viaja con los datos, llamado **TTL**. En Windows lo cambias en cuatro pasos, sin instalar nada, y se puede deshacer. Con 65 en el computador, al operador le llega 64, igual que desde el celular.
+**En corto:** muchos planes ilimitados lo son solo en el celular y traen un cupo aparte para compartir. El operador puede distinguir tu computador por un número que viaja con los datos, llamado **TTL**. En Windows lo cambias en cuatro pasos, sin instalar nada: con 65, al operador le llega 64, igual que desde el celular.
 
-El ajuste quita esa señal, pero no aumenta tu cupo: mira [qué está comprobado y qué no](#qué-está-comprobado-y-qué-no). El detalle técnico está en la [guía completa](README.md).
+El ajuste quita esa señal, pero no aumenta tu cupo: mira [qué está comprobado y qué no](#qué-está-comprobado-y-qué-no). Esta es la guía fácil para Windows; el detalle técnico está en la [guía completa](README.md).
 
-## ¿Por qué se acaban los datos para compartir si mi plan es ilimitado?
+## ¿Por qué mi plan ilimitado limita los datos para compartir?
 
 Porque son dos cuentas distintas: lo que gasta el celular y lo que gastan los equipos conectados a él. La palabra «ilimitado» suele cubrir solo la primera.
 
 - **Un ejemplo:** una oferta de Claro de febrero de 2026 incluía navegación libre y «hasta 60GB para compartir internet con otros dispositivos» ([condiciones de la oferta](https://www.claro.com.co/portal/co/recursos_contenido/pdf/terminos-y-condiciones-plan-promocional-ilimitado-cliente-todo-claro.pdf)).
 - **Le pasa a mucha gente:** en un estudio de Tigo de 2021, el 92% de los encuestados dijo que los datos que comparte tienen un límite. El 23% sintió frustración al enterarse ([Portafolio](https://www.portafolio.co/negocios/empresas/el-66-de-usuarios-moviles-comparte-datos-al-menos-3-veces-por-semana-555620)).
 
-Antes de cambiar algo, mira en la app de tu operador cuánto te queda para compartir. Si todavía tienes, el problema puede ser otro, como la señal.
+## ¿Se puede quitar el límite de datos compartidos?
+
+El límite lo pone tu plan, y solo cambia si cambias de plan. Lo que sí puedes cambiar es el número que le muestra al operador que los datos salen del computador, y eso es lo que hace esta guía.
+
+## ¿Qué hago si se me acabaron los datos para compartir?
+
+Mira en la app de tu operador cuánto te queda y cuándo se renueva. Si todavía tienes, el problema puede ser otro, como la señal. Si se acabaron, puedes esperar la renovación, comprar más o pasarte a un plan que deje compartir más.
 
 ## ¿Cómo sabe el operador que es el computador?
 
@@ -123,10 +129,6 @@ Son menores que los de la tabla anterior porque, después de tu operador, los da
 Para saberlo en tu caso, mira tu cupo en la app del operador, usa el computador un rato y vuelve a mirarlo.
 
 ## Preguntas frecuentes
-
-### ¿Con esto puedo compartir datos sin límite?
-
-No se puede prometer. El límite lo pone tu plan, y el ajuste solo cambia el número que distingue al computador.
 
 ### ¿Tengo que repetirlo cada vez que comparto datos?
 
