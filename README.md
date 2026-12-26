@@ -1,28 +1,34 @@
-# Compartir datos del celular con el computador en Colombia: por qué el operador lo nota y cómo ajustar el TTL
+[![Jovanny.CO: Qué es el TTL al compartir datos del celular y cómo ajustarlo](assets/brand/compartir-datos-ajustar-ttl-jovanny-co-header.png)](#cómo-distingue-el-operador-los-datos-compartidos)
+
+# Compartir datos del celular con el computador en Colombia: qué es el TTL y cómo ajustarlo
 
 Por [Jovanny Medina Cifuentes](#sobre-el-autor) · Analista de Sistemas y Desarrollador de Software · Cali, Colombia
 
 Programaba con fibra óptica y me pasaba lo clásico: «en mi computador funciona bien». Pero mis clientes se quejaban de lentitud. Entonces empecé a programar con los datos del celular, compartidos al portátil. Desde entonces, la experiencia de mis clientes queda bajo control mientras escribo el programa: la lentitud la noto yo antes que ellos.
 
-Compartir los datos del celular con el computador tiene un detalle: el operador puede distinguir los datos que usa el celular de los que usa el computador conectado a él, y hay planes con un cupo aparte para compartir. Esta guía explica en palabras sencillas cómo lo nota y, paso a paso, cómo ajustar el valor que lo delata —el **TTL** en IPv4 y el **Hop Limit** en IPv6— cuando compartes datos por zona Wi-Fi, punto de acceso, *hotspot* o *tethering* (en iPhone se llama [«Compartir Internet»](https://support.apple.com/es-co/111785)). Cubre Windows 10 y 11, Linux y WSL2.
+Compartir los datos del celular con el computador tiene un detalle: el operador puede distinguir los datos que usa el celular de los que usa el computador conectado a él, y hay planes con un cupo aparte para compartir. Esta guía explica en palabras sencillas cómo los distingue y, paso a paso, cómo ajustar el valor que cambia entre unos y otros —el **TTL** en IPv4 y el **Hop Limit** en IPv6— cuando compartes datos por zona Wi-Fi, punto de acceso, *hotspot* o *tethering* (en iPhone se llama [«Compartir Internet»](https://support.apple.com/es-co/111785)). Cubre Windows 10 y 11, Linux y WSL2.
 
-> **En corto:** el operador puede notar que compartes datos por el TTL, un número que lleva cada paquete. El celular sale a internet con TTL 64 y le resta 1 a todo lo que reenvía; si el computador sale con 65, a la red del operador le llega 64 desde los dos.
+¿Tienes datos ilimitados, pero pocos para compartir con tu computador? Si no eres de sistemas, empieza por la [guía fácil para Windows, de copiar y pegar](compartir-datos-ilimitados-computador.md).
+
+> **En corto:** cada paquete lleva un número, el TTL, que permite distinguir los datos del celular de los del computador. El celular sale a internet con TTL 64 y le resta 1 a todo lo que reenvía; si el computador sale con 65, a la red del operador le llega 64 desde los dos.
+
+**Úsalo dentro de tu plan.** Con el ajuste, el TTL deja de distinguir los datos del computador. No aumenta tu cupo para compartir ni es para pasarse de él.
 
 ## ¿Para qué ajustar el TTL al compartir datos?
 
-Para que el tráfico del computador llegue a la red del operador con el mismo TTL que el del celular, y ese valor ya no lo delate como uso compartido.
+Para que el tráfico del computador llegue a la red del operador con el mismo TTL que el del celular, y ese valor sea igual para los dos.
 
-En Colombia, los planes pospago «ilimitados» suelen serlo para el uso del propio celular, pero fijan un cupo aparte para compartir datos con otros equipos: en 2026, [Selectra](https://selectra.com.co/internet-hogar/portatil) (actualizado el 23/04/2026) reporta un tope de 100 GB mensuales para el uso compartido en Claro, Movistar, Tigo y ETB. Para aplicar ese cupo, el operador tiene que distinguir el tráfico del celular del de los equipos conectados a él, y una de las señales más simples es el TTL.
+En Colombia, los planes pospago «ilimitados» suelen serlo para el uso del propio celular, pero fijan un cupo aparte para compartir datos con otros equipos. Para aplicar ese cupo, el operador tiene que distinguir el tráfico del celular del de los equipos conectados a él, y una de las señales más simples es el TTL.
 
 El ajuste sirve para trabajar desde el portátil con los datos del celular: teletrabajo, viajes, lugares sin conexión fija o, como en mi caso, programar con datos móviles para notar la lentitud antes que los clientes.
 
 Antes de hacerlo, lee [qué no hace](#qué-no-hace) y [qué dice la ley en Colombia](#qué-dice-la-ley-en-colombia).
 
-## ¿Cómo nota el operador que estoy compartiendo datos?
+## ¿Cómo distingue el operador los datos compartidos?
 
 Una de las señales más simples es el TTL, un contador que lleva cada paquete de datos. El celular le resta 1 a todo lo que reenvía desde el computador, así que ese tráfico llega a la red del operador con un valor distinto al del propio celular.
 
-Piénsalo como un cupo de escalas. Cada paquete sale con un cupo, y cada equipo que lo reenvía le gasta una escala. El celular les da 64 a sus paquetes, y con 64 llegan a la red del operador. Los del portátil pasan antes por el celular, que les gasta una: llegan con 63 si el portátil usa Linux, que también da 64, o con 127 si usa Windows, que da 128. Ese número delata que hubo otro equipo. Si el portátil da 65, sus paquetes llegan con 64, igual que los del celular.
+Piénsalo como un cupo de escalas. Cada paquete sale con un cupo, y cada equipo que lo reenvía le gasta una escala. El celular les da 64 a sus paquetes, y con 64 llegan a la red del operador. Los del portátil pasan antes por el celular, que les gasta una: llegan con 63 si el portátil usa Linux, que también da 64, o con 127 si usa Windows, que da 128. Ese número muestra que hubo otro equipo. Si el portátil da 65, sus paquetes llegan con 64, igual que los del celular.
 
 En términos técnicos, cada paquete IP lleva un contador de saltos: el **TTL** en IPv4 ([RFC 791](https://www.rfc-editor.org/rfc/rfc791)) y el **Hop Limit** en IPv6 ([RFC 8200](https://www.rfc-editor.org/rfc/rfc8200)). El sistema operativo le pone un valor inicial y cada router que reenvía el paquete le resta 1. En la zona Wi-Fi, el celular es un router con NAT: a todo lo que llega del computador le resta 1 antes de mandarlo a la red del operador.
 
@@ -36,8 +42,8 @@ Por eso el operador ve valores distintos según de dónde salió el paquete:
 | Origen del paquete | Sale con | Llega a la red del operador con |
 |---|---|---|
 | El celular | 64 | 64 |
-| Windows, por la zona Wi-Fi | 128 | **127**: se nota que es compartido |
-| Linux, por la zona Wi-Fi | 64 | **63**: se nota que es compartido |
+| Windows, por la zona Wi-Fi | 128 | **127**: viene de otro equipo |
+| Linux, por la zona Wi-Fi | 64 | **63**: viene de otro equipo |
 | Windows o Linux con TTL 65 | 65 | 64: igual que el celular |
 
 ```mermaid
@@ -141,9 +147,11 @@ En WSL2 en modo NAT, ese 63 es correcto: el celular responde con 64 y Windows, q
 
 En IPv6, el router de la red puede anunciar su propio Hop Limit (campo *Cur Hop Limit*, [RFC 4861](https://www.rfc-editor.org/rfc/rfc4861)). Por eso conviene verificar con el equipo ya conectado a la zona Wi-Fi.
 
+En una medición del 23 de diciembre de 2026, con un iPhone en la red de un operador colombiano, un servicio en línea mostró el TTL con el que le llegaba cada conexión. El máximo fue 47 desde el iPhone. Desde Windows 11 pasó de 110 a 47 con el ajuste, y desde WSL2 en modo NAT, de 45 a 47. No se comprobó cómo cuenta el operador esos datos.
+
 ## ¿Qué no hace?
 
-- **No regala datos.** El volumen se sigue contando en tu plan; lo único que cambia es que el TTL no delata al computador.
+- **No regala datos.** El volumen se sigue contando en tu plan; lo único que cambia es el TTL con el que llegan los datos del computador.
 - **No es la única señal.** El operador también puede reconocer el uso compartido por otros rasgos del tráfico —los dominios y cabeceras propios de cada sistema operativo, como los de las actualizaciones de Windows—, por el APN que usa el celular para compartir o por la configuración del operador en el celular.
 - **No cambia tu contrato.** El cupo para compartir y los usos permitidos los fijan los términos y condiciones de tu plan: léelos.
 - **No cambia los paquetes con TTL propio.** Las aplicaciones que fijan su propio TTL, como `traceroute`, no usan el valor por defecto.
@@ -165,3 +173,5 @@ Más sobre su trabajo en [Jovanny.CO](https://www.jovanny.co).
 ---
 
 Licencia [CC BY 4.0](LICENSE): puedes compartir y adaptar este contenido, incluso con fines comerciales, dando crédito al [autor](#sobre-el-autor). Los datos para citarlo están en [`CITATION.cff`](CITATION.cff).
+
+[![Jovanny.CO: 64 más cada router en medio: ajusta el TTL y comprueba con ping que llegue en 64](assets/brand/compartir-datos-ajustar-ttl-jovanny-co-footer.png)](#cómo-comprobar-que-quedó-bien)
