@@ -1,3 +1,5 @@
+[![Jovanny.CO: Ilimitado en el celular... hasta que toca compartir](assets/brand/cancion-ilimitado-compartir-datos-jovanny-co-header.png)](#prompt)
+
 # Ilimitado (hasta que toca compartir)
 
 Canción de 55 segundos para acompañar la [guía fácil](compartir-datos-ilimitados-computador.md). Se crea en [Flow Music](https://www.flowmusic.app) con Lyria 4.
@@ -100,3 +102,5 @@ Primer comentario, fijado
 - El jefe suena con otra voz; si sale con la del cantante, se pierde el chiste.
 - La última palabra es «descripción».
 - No promete datos gratis ni compartir sin límite. Si se cambia un verso, eso se conserva.
+
+[![Jovanny.CO: Revisa ritmo, voces y cierre antes de publicar la canción](assets/brand/cancion-ilimitado-compartir-datos-jovanny-co-footer.png)](compartir-datos-ilimitados-computador.md)
